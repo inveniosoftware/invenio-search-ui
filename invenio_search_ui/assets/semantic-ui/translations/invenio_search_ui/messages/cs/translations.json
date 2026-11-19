@@ -6,9 +6,8 @@
   "Show all sub facets of ": "Zobrazit všechny podfacety pro ",
   "Clear selection": "Odstranit výběr",
   "Clear": "Vymazat",
+  "results found": "nalezených výsledků",
   "results per page": "výsledků na stránku",
-  "<0></0> results found": "Nalezeno <0></0> výsledků",
-  " ": " ",
   "Search": "Hledat",
   "Search records...": "Hledat záznamy...",
   "All records": "Všechny záznamy",
@@ -17,5 +16,13 @@
   "Sort by": "Řadit podle",
   "Filter results": "Filtrovat výsledky",
   "Search filters": "Vyhledávací filtry",
-  "Search results": "Výsledky hledání"
+  "Search results": "Výsledky hledání",
+  "Last 6 months": "Za posledních 6 měsíců",
+  "Last 1 year": "Za poslední 1 rok",
+  "Last 5 years": "Za posledních 5 let",
+  "to": "komu",
+  "Custom Dates": "Vlastní datumy",
+  "YYYY": "RRRR",
+  "MM": "MM",
+  "DD": "DD"
 }

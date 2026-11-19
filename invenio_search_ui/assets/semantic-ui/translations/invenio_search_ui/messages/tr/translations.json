@@ -6,9 +6,8 @@
   "Show all sub facets of ": "Tüm alt yönlerini göster",
   "Clear selection": "Seçimi temizle",
   "Clear": "Temizle",
+  "results found": "sonuç bulundu",
   "results per page": "sayfa başına sonuç sayısı",
-  "<0></0> results found": "<0></0>sonuç bulundu",
-  " ": " ",
   "Search": "Ara",
   "Search records...": "Kayıtları ara...",
   "All records": "Tüm kayıtlar",
@@ -17,5 +16,13 @@
   "Sort by": "Sırala",
   "Filter results": "Sonuçları filtrele",
   "Search filters": "Arama filtreleri",
-  "Search results": "Arama Sonuçları"
+  "Search results": "Arama Sonuçları",
+  "Last 6 months": "Son 6 ay",
+  "Last 1 year": "Son 1 yıl",
+  "Last 5 years": "Son 5 yıl",
+  "to": "ila",
+  "Custom Dates": "Özel Tarihler",
+  "YYYY": "YYYY",
+  "MM": "AA",
+  "DD": "GG"
 }

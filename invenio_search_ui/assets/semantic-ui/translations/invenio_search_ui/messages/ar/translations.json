@@ -6,9 +6,8 @@
   "Show all sub facets of ": "عرض كل الأوجه الفرعية لـ",
   "Clear selection": "مسح التحدبد",
   "Clear": "مسح",
+  "results found": "تم العثور على النتائج",
   "results per page": "عدد النتائج في الصّفحة",
-  "<0></0> results found": "<0></0> النتائج",
-  " ": " ",
   "Search": "بحث",
   "Search records...": "البحث عن تسجيلات...",
   "All records": "كل التّسجيلات",
@@ -17,5 +16,13 @@
   "Sort by": "مرتبة حسب",
   "Filter results": "تصفية النتائج ",
   "Search filters": "فلتر البحث",
-  "Search results": "نتائج البحث"
+  "Search results": "نتائج البحث",
+  "Last 6 months": "آخر 6 أشهر",
+  "Last 1 year": " سنة 1 الماضية",
+  "Last 5 years": " السنوات 5 الماضية",
+  "to": "إلى",
+  "Custom Dates": "حدّد التواريخ",
+  "YYYY": "YYYY",
+  "MM": "MM",
+  "DD": "DD"
 }
