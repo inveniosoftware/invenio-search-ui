@@ -6,9 +6,8 @@
   "Show all sub facets of ": "Mostrar todas las subfacetas de",
   "Clear selection": "Borrar selección",
   "Clear": "Borrar",
+  "results found": "resultados encontrados",
   "results per page": "resultados por página",
-  "<0></0> results found": "<0></0>Resultados encontrados",
-  " ": " ",
   "Search": "Buscar",
   "Search records...": "Buscar registros...",
   "All records": "Todos los registros",
@@ -17,5 +16,13 @@
   "Sort by": "Ordenado por",
   "Filter results": "Filtrar Resultados",
   "Search filters": "Filtros de búsqueda",
-  "Search results": "Resultados de la búsqueda"
+  "Search results": "Resultados de la búsqueda",
+  "Last 6 months": "Últimos 6 meses",
+  "Last 1 year": "Último año",
+  "Last 5 years": "Últimos 5 años",
+  "to": "a",
+  "Custom Dates": "Fechas personalizadas",
+  "YYYY": "AAAA",
+  "MM": "MM",
+  "DD": "DD"
 }
